@@ -1,0 +1,12 @@
+packages:
+  - '.'
+
+allowBuilds:
+  '@iamjariwala/react-doc-viewer': false
+  canvas: false
+  sharp: false
+  unrs-resolver: false
+
+permissions:
+  '@reduxjs/toolkit':
+    skills: false
